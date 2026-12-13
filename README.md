@@ -37,3 +37,7 @@ Our sample, hypotheses, and analytic plan were preregistered on Open Science Fra
 ## Note on Publicly Accessible Data
 
 The publicly available dataset (_public_data.csv_) only includes participants who explicitly consented to us sharing their deidentified data (_N_ = 61). Results reported in our manuscript are from analyses of the complete dataset (_N_ = 65), which includes participants who did not consent to data sharing.
+
+## Contact
+
+Please direct all questions to Hannah E. Marshall (hannah.e.marshall@usc.edu).
